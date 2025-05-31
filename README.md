@@ -85,6 +85,8 @@ The main next step for this repo will be to finish the aforementioned PHY driver
 
 >[!WARNING]
 > It is *REALLY* hard to make Vitis applications pick up hardware changes made to an .xsa file. In my experience, your best bet, upon making a hardware change, is going to be to make a new platform with the new .xsa file, make new application components using that platform, and then import any existing .h and .c files from applications using the old platform to them. Otherwise, it is really easy to think something is wrong with your code with it is just because a random change didn't carry over.
+>
+>This is something that will be necessary to do when changing the speed of Ethernet communication. It will have to be changed both on the hardware level, by modifying the ENET0 clock of the processing system by going to the Clocks tab when editing the settings of the processing system in a Vivado block diagram, and in software, by passing a different speed into the PHY driver functions, once they have been finished.
 
 >[!NOTE]
 > The PHY used is a Marvell 88E1518 PHY, the documentation for which can be found online. The same applies to the Ethernet and SPI modules on the ZedBoards, the drivers for which can be found [here](https://github.com/Xilinx/embeddedsw/blob/master/XilinxProcessorIPLib/drivers/) under the `xemacps` and `xspips` folders, respectively. The documentation in `xemacps.h` is particularly helpful. There are also various resources cited in the bibliography of our final report that could be useful, especially the videos by Bina Bhatt regarding how to make Ethernet work on ZedBoards.
