@@ -1,7 +1,7 @@
 # 24-25_Synaptic_Communication_Loop
 This repo contains Vivado and Vitis projects concerning the Ethernet-SPI communication loop for communication between system units. Testing scripts for Ethernet communication between two boards, as well as the full Ethernet-SPI communication loop, are included. There are also backups of the code for the full loop and code for Gigabit Ethernet communication between two boards, just in case changes made while documenting the projects caused any issues. The diagram for the full communication loop, as it is currently implemented, is shown below:
 
-![The flowchart for the full communication loop](./Documents/Synaptic%20Module%and%Eth%Flowchart.png)
+![The flowchart for the full communication loop](./Documents/Synaptic%20Module%20and%20Eth%20Flowchart.png)
 
 # [STEP 1] Vivado Project Setup & Synthesis
 
