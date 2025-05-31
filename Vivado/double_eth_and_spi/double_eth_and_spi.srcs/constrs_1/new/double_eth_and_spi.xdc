@@ -1,0 +1,18 @@
+set_property IOSTANDARD LVCMOS33 [get_ports {MOSI_DATA_READY_tri_io[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {STATUS_LED_tri_o[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {MISO_DATA_READY_tri_io[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {START_TEST_tri_i[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports SPI0_MISO]
+set_property IOSTANDARD LVCMOS33 [get_ports SPI0_MOSI]
+set_property IOSTANDARD LVCMOS33 [get_ports SPI0_SS]
+
+set_property PACKAGE_PIN V10 [get_ports {MOSI_DATA_READY_tri_io[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports SPI0_SCLK]
+set_property PACKAGE_PIN V9 [get_ports SPI0_MISO]
+set_property PACKAGE_PIN W10 [get_ports SPI0_MOSI]
+set_property PACKAGE_PIN V8 [get_ports SPI0_SCLK]
+set_property PACKAGE_PIN V12 [get_ports SPI0_SS]
+set_property PACKAGE_PIN W8 [get_ports {MISO_DATA_READY_tri_io[0]}]
+
+set_property PACKAGE_PIN W12 [get_ports {START_TEST_tri_i[0]}]
+set_property PACKAGE_PIN W11 [get_ports {STATUS_LED_tri_o[0]}]

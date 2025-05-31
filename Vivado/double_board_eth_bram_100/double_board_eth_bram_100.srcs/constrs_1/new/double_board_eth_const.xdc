@@ -1,0 +1,8 @@
+set_property PACKAGE_PIN W8 [get_ports {START_TEST_tri_i[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {START_TEST_tri_i[0]}]
+set_property PACKAGE_PIN V10 [get_ports {STATUS_LEDS_tri_o[2]}]
+set_property PACKAGE_PIN W11 [get_ports {STATUS_LEDS_tri_o[1]}]
+set_property PACKAGE_PIN W12 [get_ports {STATUS_LEDS_tri_o[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {STATUS_LEDS_tri_o[2]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {STATUS_LEDS_tri_o[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {STATUS_LEDS_tri_o[0]}]
