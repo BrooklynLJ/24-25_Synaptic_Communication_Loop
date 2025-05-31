@@ -93,3 +93,6 @@ The main next step for this repo will be to finish the aforementioned PHY driver
 
 >[!WARNING]
 >When doing development with Gigabit Ethernet, it is important to make sure there is always at least one free TxBd at any given moment, as Xilinx has documented that frames can be double-sent if that is not the case (see the main driver files of the different projects, as well as the Known Issues page of the Ethernet section in the ZedBoard's Technical Reference Manual for more information).
+
+>[!CAUTION]
+>When using SPI0 in controller mode, which is what is needed for the full communication loop and will be needed once the synaptic module is ready for testing, the `SPI0_SS_I` pin **MUST** be grounded by using the constant IP and setting the value to 0. This prevents the module from thinking it is in multiple master mode, which can cause issues in functionality. This is talked about in the SPI section of the ZedBoard technical reference manual. 
