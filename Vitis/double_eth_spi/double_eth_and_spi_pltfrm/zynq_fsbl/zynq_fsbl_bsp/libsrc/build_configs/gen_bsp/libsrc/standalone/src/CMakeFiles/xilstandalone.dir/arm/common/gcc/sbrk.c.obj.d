@@ -1,0 +1,10 @@
+libsrc/standalone/src/CMakeFiles/xilstandalone.dir/arm/common/gcc/sbrk.c.obj: \
+ C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/standalone/src/arm/common/gcc/sbrk.c \
+ C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xil_types.h \
+ C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/bspconfig.h \
+ C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xmem_config.h \
+ C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xparameters_ps.h
+C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xil_types.h:
+C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/bspconfig.h:
+C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xmem_config.h:
+C:/XUP1/Senior_Design/Vitis_Workspaces/double_eth_and_spi/double_eth_and_spi_pltfrm/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/include/xparameters_ps.h:
