@@ -34,7 +34,7 @@ Now go to `File->Export Hardware`, making sure to include the bitstream. This ge
 The Vitis workspace for the full communication loop, including some under-development code discussed later, is [here](./Vitis/double_eth_spi), and the Ethernet only project's workspace is [here](./Vitis/double_eth_100_tester).
 
 >[!WARNING]
-> A possible issue with using Vitis workspaces is that the CMake files will not have the correct file addresses. In this case, simply create a new platofrm and applications and then import the necessary .c and .h files into the directory
+> A possible issue with using Vitis workspaces is that the CMake files will not have the correct file addresses. In this case, simply create a new platform and applications and then import the necessary .c and .h files into the directory
 > of the relevant applications.
 >
 > *HOWEVER*, if you do create a new platform component, there is an issue with Vitis where, if a BRAM controller and peripheral are used in the hardware design, the bram drivers are not imported with the Board Support Package (BSP). In order to
